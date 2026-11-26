@@ -45,8 +45,8 @@ This repo has the **backend** for that system and a **software simulation of the
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/<your-username>/upi-offline-mesh.git
-cd upi-offline-mesh
+git clone https://github.com/Omkar24pr/UPI-Offline-Mesh-Payment-System.git
+cd UPI-Offline-Mesh-Payment-System
 
 python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
@@ -323,14 +323,10 @@ These come from the concept itself ("no internet anywhere in the chain"), not fr
 
 ---
 
-## 🙏 Credits
+## 👤 Author
 
-This is a Python port of [perryvegehan/UPI_Without_Internet](https://github.com/perryvegehan/UPI_Without_Internet), which was originally written in Java with Spring Boot. It keeps the same design and wire format, with a few additions:
+**Omkar Prajapati**
 
-- Insufficient-balance payments now return `REJECTED`. The original reported them as `SETTLED` while recording them as rejected.
-- Money is stored as integer paise, so there are no float rounding errors.
-- A sender cannot pay themselves.
-- New tests: a 100-thread duplicate storm, replay, future-dated packets, wrong key and TTL.
-- A one-command terminal demo.
+---
 
 <div align="center"><sub>Built as a learning project on payment systems, applied cryptography and distributed idempotency.</sub></div>
